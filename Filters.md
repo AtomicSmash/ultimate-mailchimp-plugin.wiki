@@ -1,10 +1,8 @@
 ## Available filters
 
-![mailchimp](https://user-images.githubusercontent.com/1636310/43140342-afc1f09c-8f4b-11e8-9595-b9520b6e0e9c.png)
-
 WooCommerce checkout filters, these all let you edit different parts of the checkout process.
 
-`ul_mc_custom_merge_fields` - An array of merge fields sent to MailChimp.
+![mailchimp](https://user-images.githubusercontent.com/1636310/43140342-afc1f09c-8f4b-11e8-9595-b9520b6e0e9c.png)
 
 `ul_mc_checkout_title` - The title in WooCommerce signup box.
 
@@ -13,6 +11,13 @@ WooCommerce checkout filters, these all let you edit different parts of the chec
 `ul_mc_checkout_paragraph_one` - This is for the paragraph **before** the opt-in checkbox
 
 `ul_mc_checkout_paragraph_two` - This is for the paragraph **after** the opt-in checkbox
+
+
+## Merge fields
+
+You can tweak the merge fields using this filter.
+
+`ul_mc_custom_merge_fields` - An array of merge fields sent to MailChimp.
 
 ## Example use of filters
 
