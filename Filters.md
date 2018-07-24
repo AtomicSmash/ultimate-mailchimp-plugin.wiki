@@ -1,5 +1,7 @@
 ## Available filters
 
+![mailchimp](https://user-images.githubusercontent.com/1636310/43140342-afc1f09c-8f4b-11e8-9595-b9520b6e0e9c.png)
+
 WooCommerce checkout filters, these all let you edit different parts of the checkout process.
 
 `ul_mc_custom_merge_fields` - An array of merge fields sent to MailChimp.
