@@ -12,33 +12,6 @@ WooCommerce checkout filters, these all let you edit different parts of the chec
 
 `ul_mc_checkout_paragraph_two` - This is for the paragraph **after** the opt-in checkbox
 
-
-## Merge fields
-
-You can tweak the merge fields using this filter.
-
-`ul_mc_custom_merge_fields` - An array of merge fields sent to MailChimp.
-
-## Example use of filters
-
-Setting up merge fields that will be sent to MailChimp
-
-```
-function my_custom_merge_fields( $merge_fields ) {
-
-    // You use the field name
-    // $merge_fields['CUSTOM'] = 'Custom data processing here';
-
-    // Or use the field key
-    $merge_fields['MERGE5'] = 'Custom data processing here';
-
-    return $merge_fields;
-
-}
-add_filter( 'ul_mc_custom_merge_fields', 'my_custom_merge_fields' );
-
-```
-
 Tweaking any of the text based filters above.
 
 ```
@@ -46,4 +19,28 @@ function my_custom_title( $example ) {
     return 'My custom title';
 }
 add_filter( 'ul_mc_checkout_title', 'my_custom_title' );
+```
+## Merge fields
+
+You can tweak the merge fields using this filter.
+
+`ul_mc_custom_merge_fields` - An array of merge fields sent to MailChimp.
+
+### Example
+
+```
+function my_custom_merge_fields( $merge_fields ) {
+
+    // The two default merge fields sent to MailChimp are:
+    // $merge_fields['FNAME']
+    // $merge_fields['LNAME']
+
+    // Simply add your key + data like so:
+    $merge_fields['MERGE5'] = 'Custom data processing here';
+
+    return $merge_fields;
+
+}
+add_filter( 'ul_mc_custom_merge_fields', 'my_custom_merge_fields' );
+
 ```
