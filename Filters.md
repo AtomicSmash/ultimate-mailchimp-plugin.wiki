@@ -35,7 +35,7 @@ You can tweak the merge fields using this filter.
 function my_custom_merge_fields( $merge_fields ) {
 
     // Simply add your key + data like so:
-    $merge_fields['MERGE5'] = 'Custom data processing here';
+    $merge_fields['MMERGE4'] = 'Custom data processing here';
 
     return $merge_fields;
 
