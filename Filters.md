@@ -32,7 +32,7 @@ You can tweak the merge fields using this filter.
     // $merge_fields['LNAME']
 
 ```
-function my_custom_merge_fields( $merge_fields ) {
+function my_custom_merge_fields( $merge_fields, $user ) {
 
     // Simply add your key + data like so:
     $merge_fields['MMERGE4'] = 'Custom data processing here';
@@ -40,6 +40,6 @@ function my_custom_merge_fields( $merge_fields ) {
     return $merge_fields;
 
 }
-add_filter( 'ul_mc_custom_merge_fields', 'my_custom_merge_fields' );
+add_filter( 'ul_mc_custom_merge_fields', 'my_custom_merge_fields', 10, 2 );
 
 ```
