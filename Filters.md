@@ -27,13 +27,12 @@ You can tweak the merge fields using this filter.
 `ul_mc_custom_merge_fields` - An array of merge fields sent to MailChimp.
 
 ### Example
-
-```
-function my_custom_merge_fields( $merge_fields ) {
-
     // The two default merge fields sent to MailChimp are:
     // $merge_fields['FNAME']
     // $merge_fields['LNAME']
+
+```
+function my_custom_merge_fields( $merge_fields ) {
 
     // Simply add your key + data like so:
     $merge_fields['MERGE5'] = 'Custom data processing here';
